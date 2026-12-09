@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily trivia</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #050a14; }
+    iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .fallback { position: fixed; bottom: 12px; right: 12px; font: 14px system-ui; }
+    .fallback a { color: #9ccbd3; }
+  </style>
+</head>
+<body>
+  <iframe src="https://krillion.io/" title="Krillion" allow="clipboard-write" loading="lazy"></iframe>
+  <p class="fallback"><a href="https://krillion.io/" target="_blank" rel="noopener">Open in a new tab</a></p>
+</body>
+</html>
